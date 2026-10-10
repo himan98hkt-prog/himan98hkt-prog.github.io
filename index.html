@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Desk Clock</title>
+<meta name="description" content="책상 위의 가장 아름다운 시계 — 실시간으로 움직이는 20가지 테마 탁상시계">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#0d0d10; --text:#ece9e2; --muted:#a29e94; --gold:#e9c987; --line:#2a2a31; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f7f5f0; --text:#1d1c1a; --muted:#6b675f; --gold:#9a7a32; --line:#e4e0d6; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); line-height:1.7;
+         font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:56px 20px 64px; text-align:center; }
+  img { width:128px; height:128px; border-radius:28px; box-shadow:0 12px 40px rgba(0,0,0,.35); }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-style:italic; font-weight:500; color:var(--gold);
+       font-size:40px; margin:24px 0 4px; }
+  .tag { color:var(--muted); margin:0 0 32px; }
+  ul { list-style:none; padding:0; margin:0 0 36px; }
+  li { padding:8px 0; border-bottom:1px solid var(--line); }
+  a { color:var(--gold); }
+  .links { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .links a { text-decoration:none; border:1px solid var(--line); border-radius:24px; padding:8px 18px; }
+  footer { margin-top:40px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="Retro Desk Clock 아이콘">
+  <h1>Retro Desk Clock</h1>
+  <p class="tag">책상 위의 가장 아름다운 시계</p>
+  <ul>
+    <li>실시간으로 움직이는 20가지 테마 — 감성 · 화려함 · 우주 · 자연 · 미니멀</li>
+    <li>6가지 시계 스타일과 공휴일 달력 · D-DAY</li>
+    <li>수면 사운드 · 해돋이 알람 · 집중 타이머</li>
+    <li>야간 모드 · 번인 방지 강화 · 태블릿 인테리어 모드</li>
+  </ul>
+  <div class="links">
+    <a href="/deskclock-privacy/">개인정보처리방침 · Privacy Policy</a>
+    <a href="mailto:acellelando@naver.com">문의 · Contact</a>
+  </div>
+  <footer>© Retro Desk Clock 개발팀</footer>
+</main>
+</body>
+</html>
